@@ -1,4 +1,4 @@
-FROM ghcr.io/project0/container-hub/base:20261127-410
+FROM ghcr.io/project0/container-hub/base:20261201-411
 
 # renovate: datasource=github-releases depName=roundcube/roundcubemail
 ARG ROUNDCUBEMAIL_VERSION=1.7.7
