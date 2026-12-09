@@ -2,7 +2,7 @@ FROM ghcr.io/project0/container-hub/base-devel:20261208-415 as builder
 WORKDIR /src
 
 # renovate: datasource=golang-version depName=go versioning=conan
-ARG GO_VERSION=1.27.4
+ARG GO_VERSION=1.27.5
 
 # renovate: datasource=github-releases depName=restic/restic
 ARG RESTIC_VERSION="v0.20.0" \
