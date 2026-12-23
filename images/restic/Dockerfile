@@ -1,4 +1,4 @@
-FROM ghcr.io/project0/container-hub/base-devel:20261222-424 as builder
+FROM ghcr.io/project0/container-hub/base-devel:20261223-426 as builder
 WORKDIR /src
 
 # renovate: datasource=golang-version depName=go versioning=conan
