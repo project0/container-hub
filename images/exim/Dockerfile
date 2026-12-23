@@ -23,7 +23,7 @@ RUN cd /src/exim/src \
     && cp -aRv /usr/lib64/mariadb/* "${DESTDIR}/usr/lib64/"
 
 # Build target docker image
-FROM ghcr.io/project0/container-hub/base:20261222-424
+FROM ghcr.io/project0/container-hub/base:20261223-426
 
 ## install libary deps
 RUN yum -y install mariadb-connector-c openssl-libs libidn libidn2 libdb pcre2 libspf2 libopendmarc \

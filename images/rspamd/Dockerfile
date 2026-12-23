@@ -41,7 +41,7 @@ RUN git get-release "${RSPAMD_REPO}" "${RSPAMD_VERSION}*" rspamd \
 RUN find /build -iname '*.la' -delete -o -iname *'*.a' -delete \
     && rm -rf /build/usr/include
 
-FROM ghcr.io/project0/container-hub/base:20261222-424
+FROM ghcr.io/project0/container-hub/base:20261223-426
 
 ENV RSPAMD_USER=rspamd
 
