@@ -1,4 +1,4 @@
-FROM ghcr.io/project0/container-hub/base-devel:20261223-426 AS builder
+FROM ghcr.io/project0/container-hub/base-devel:20261224-427 AS builder
 
 ENV DESTDIR=/build
 WORKDIR /src
@@ -27,7 +27,7 @@ RUN yum -y install rust cargo pcre2-devel libxml2-devel json-c-devel ncurses-dev
     && cmake --build build \
     && cmake --install build
 
-FROM ghcr.io/project0/container-hub/base:20261223-426
+FROM ghcr.io/project0/container-hub/base:20261224-427
 
 ENV CLAMAV_USER=clamav
 
